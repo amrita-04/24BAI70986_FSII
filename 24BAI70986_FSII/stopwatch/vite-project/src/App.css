@@ -1,0 +1,48 @@
+.stopwatch-container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.stopwatch-container h1 {
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.stopwatch-container h2 {
+  font-size: 70px;
+  margin-bottom: 40px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.buttons button {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 25px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.start {
+  background-color: #4caf50;
+  color: white;
+}
+
+.stop {
+  background-color: #ff9800;
+  color: white;
+}
+
+.reset {
+  background-color: #f44336;
+  color: white;
+}
+
+.buttons button:hover {
+  opacity: 0.8;
+}
